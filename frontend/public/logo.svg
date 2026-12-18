@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="ob-bg" x1="12" y1="8" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191F34" />
+      <stop offset="100%" stop-color="#0B0F1A" />
+    </linearGradient>
+    <linearGradient id="ob-coral" x1="20" y1="26" x2="100" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF4D5A" />
+      <stop offset="55%" stop-color="#FF7849" />
+      <stop offset="100%" stop-color="#FFB020" />
+    </linearGradient>
+    <linearGradient id="ob-mint" x1="34" y1="74" x2="96" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06D6A0" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#ob-bg)" stroke="rgba(255,255,255,0.14)" stroke-width="2" />
+  <!-- Open Book Pages forming an Express Highway Horizon -->
+  <path d="M24 38C24 33.5817 27.5817 30 32 30H48C54.6274 30 60 35.3726 60 42V88C54 83.5 46 81 36 81H29C26.2386 81 24 78.7614 24 76V38Z" fill="url(#ob-coral)" fill-opacity="0.22" stroke="url(#ob-coral)" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M96 38C96 33.5817 92.4183 30 88 30H72C65.3726 30 60 35.3726 60 42V88C66 83.5 74 81 84 81H91C93.7614 81 96 78.7614 96 76V38Z" fill="url(#ob-mint)" fill-opacity="0.16" stroke="url(#ob-mint)" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Dynamic Route / Road Ribbon sweeping across the book spine -->
+  <path d="M32 68C44 68 48 48 60 48C72 48 76 68 88 68" stroke="url(#ob-coral)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M37 74H47M73 74H83" stroke="rgba(255,255,255,0.65)" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Smart Bus / Ride Spark Node -->
+  <circle cx="60" cy="48" r="7" fill="#0B0F1A" stroke="#FFB020" stroke-width="3.5"/>
+  <circle cx="60" cy="48" r="2.5" fill="#06D6A0"/>
+</svg>
